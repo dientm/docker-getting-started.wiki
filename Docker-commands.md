@@ -23,3 +23,8 @@ docker tag image username/repository:tag
 docker run -i -t hello-world /bin/bash
 ```
 
+```
+# list out image/ container
+docker images
+docker containers
+```
